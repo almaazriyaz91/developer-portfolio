@@ -1,10 +1,10 @@
 from app.schemas import (
     SkillCreate,
     SkillUpdate,
-    SkillResponce,
+    SkillResponse,
     ProjectCreate,
     ProjectUpdate,
-    ProjectResponce,
+    ProjectResponse,
     SkillReorder,
     ProjectReorder
 )
@@ -38,7 +38,7 @@ def test_schemas():
     # ========================
     # SKILL RESPONCE TEST
     # ========================
-    skill_responce = SkillResponce(
+    skill_responce = SkillResponse(
         id=1,
         name="Python",
         icon_class="fah fa-python",
@@ -78,7 +78,7 @@ def test_schemas():
     # ========================
     # PROJECT RESPONCE TEST 
     # ========================
-    project_responce = ProjectResponce(
+    project_responce = ProjectResponse(
         id=1,
         title="My Portfolio",
         description="Personal Portfolio Website.",

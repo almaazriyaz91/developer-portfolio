@@ -65,7 +65,7 @@ class SkillUpdate(BaseModel):
     )
 
 
-class SkillResponce(SkillBase):
+class SkillResponse(SkillBase):
     id: int
     model_config = ConfigDict(from_attributes=True)
 
@@ -162,7 +162,7 @@ class ProjectUpdate(BaseModel):
     )
 
 
-class ProjectResponce(ProjectBase):
+class ProjectResponse(ProjectBase):
     id: int
     model_config = ConfigDict(from_attributes=True)
 
@@ -185,6 +185,6 @@ class ProjectReorder(BaseModel):
 # ===============================
 # Portfolio Responce Schemas
 # ===============================
-class PortfolioResponce(BaseModel):
-    skills: list[SkillResponce]
-    projects: list[ProjectResponce]
+class PortfolioResponse(BaseModel):
+    skills: list[SkillResponse]
+    projects: list[ProjectResponse]
